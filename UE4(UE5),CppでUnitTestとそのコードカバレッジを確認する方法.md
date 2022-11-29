@@ -14,6 +14,7 @@ CI/CDへの組み込み
 
 ## 確認環境
 Github版UnrealEngine5.1 (Tag: Branch_5.1.0-release)\
+(Github版UnrealEngine4.27 など、UE4でも可能です)\
 VisualStudio Community 2019
 
 OpenCppCoverage v0.9.9.0
@@ -183,3 +184,10 @@ UnrealEditor-Cmd.exeが起動して、テストが実行される。終了する
 無事結果が変わっていて、正常にカバレッジの計測とそのレポートとなっていることが確認出来た\
 
 ## 参考にさせて頂いた資料・サイトなど
+| 資料・サイト | 内容 | 補足 |
+|--|--|--|
+| https://docs.unrealengine.com/4.26/ja/TestingAndOptimization/Automation/AutomationSpec/<br>https://docs.unrealengine.com/4.26/ja/TestingAndOptimization/Automation/TechnicalGuide/ | UE4のAutomationTestingの公式ドキュメント |  |
+| [ Google test + UE4 automation test + code coverage - C++](https://forums.unrealengine.com/t/a-template-for-c-project-with-test-environment-google-test-ue4-automation-test-code-coverage/145881)<br>https://github.com/NansPellicari/UE4-TPL-CppWithTestEnv | カバレッジレポートを見やすく整えるフローのテンプレートプロジェクト<br>OCCとUE4の連携の参考に。 |  |
+| [Unreal C++でRubyのRSpecっぽくテストを書く](https://qiita.com/torini/items/6b34a27650ba31f29919) | AutomationSpecテストの作成の参考に。 |  |
+| [[UE4] 自動テストの追加方法](http://historia.co.jp/archives/698/)<br>[[UE4] コマンドから自動テストを実行してみる](https://historia.co.jp/archives/9805/) | UE4のテストとCLI実行の参考に。他にもCLIのオプションなどの参考になる記事もあった。 |  |
+|  |  |  |
